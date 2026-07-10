@@ -1,23 +1,29 @@
 {
   "version": 2,
+  "buildCommand": "npm run vercel-build",
+  "outputDirectory": "bar/build/web",
   "builds": [
     {
-      "src": "server.js",
+      "src": "bar/mercado_pago_backend/server.js",
       "use": "@vercel/node"
     }
   ],
   "routes": [
     {
       "src": "/health",
-      "dest": "server.js"
+      "dest": "bar/mercado_pago_backend/server.js"
     },
     {
       "src": "/info",
-      "dest": "server.js"
+      "dest": "bar/mercado_pago_backend/server.js"
     },
     {
       "src": "/api/(.*)",
-      "dest": "server.js"
+      "dest": "bar/mercado_pago_backend/server.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
     }
   ]
 }

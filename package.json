@@ -1,0 +1,10 @@
+{
+  "name": "buscabar",
+  "version": "1.0.0",
+  "scripts": {
+    "vercel-build": "cd bar && flutter pub get && flutter build web --release"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
